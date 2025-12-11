@@ -1,0 +1,1 @@
+{"CVE-2024-12345": {"severity": "critical", "desc": "RCE vulnerability in unsafe deserialization", "patch": "Update to patched version"}}

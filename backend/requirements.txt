@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn
+pydantic
+python-dotenv
+langchain>=0.2.0
+langchain-openai>=0.0.5
+python-jose
+requests

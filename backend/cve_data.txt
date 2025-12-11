@@ -1,0 +1,29 @@
+CVE-2024-12345
+Severity: critical
+Description: RCE vulnerability in unsafe deserialization
+Patch: Update to patched version
+
+CVE-2024-99999
+Severity: high
+Description: Information disclosure in logging
+Patch: Apply improved sanitization
+
+CVE-2025-00001
+Severity: medium
+Description: Path traversal vulnerability in file upload handler allowing access to arbitrary files when filenames are not normalized.
+Patch: Normalize and validate filenames; restrict upload directory and enforce allow-list.
+
+CVE-2024-54321
+Severity: high
+Description: Broken access control in admin endpoints allowing privilege escalation via missing role checks.
+Patch: Add RBAC checks and validate user roles on sensitive endpoints.
+
+CVE-2023-11111
+Severity: low
+Description: Information leak in debug endpoint exposing stack traces in production.
+Patch: Disable debug endpoints in prod and sanitize error responses.
+
+CVE-2024-77777
+Severity: critical
+Description: Deserialization of untrusted data resulting in remote code execution in background worker.
+Patch: Replace insecure deserialization with safe parsers or sign+verify serialized payloads.
